@@ -1,0 +1,258 @@
+{
+  "method": "seasonal z-score + IsolationForest + AutoEncoder",
+  "top_events": [
+    {
+      "date": "2022-09-06",
+      "area_km2": 639.19,
+      "seasonal_z": 1.769,
+      "iso_score": 0.583,
+      "ae_score": 0.9229999780654907,
+      "anomaly_score": 0.672
+    },
+    {
+      "date": "2024-08-16",
+      "area_km2": 694.13,
+      "seasonal_z": 2.004,
+      "iso_score": 0.579,
+      "ae_score": 0.746999979019165,
+      "anomaly_score": 0.619
+    },
+    {
+      "date": "2021-08-22",
+      "area_km2": 352.78,
+      "seasonal_z": -1.796,
+      "iso_score": 0.599,
+      "ae_score": 1.0410000085830688,
+      "anomaly_score": 0.617
+    },
+    {
+      "date": "2022-08-15",
+      "area_km2": 744.98,
+      "seasonal_z": 2.5,
+      "iso_score": 0.617,
+      "ae_score": 0.45899999141693115,
+      "anomaly_score": 0.593
+    },
+    {
+      "date": "2024-08-15",
+      "area_km2": 664.79,
+      "seasonal_z": 1.618,
+      "iso_score": 0.584,
+      "ae_score": 0.6380000114440918,
+      "anomaly_score": 0.578
+    },
+    {
+      "date": "2024-08-14",
+      "area_km2": 633.96,
+      "seasonal_z": 1.239,
+      "iso_score": 0.595,
+      "ae_score": 0.5559999942779541,
+      "anomaly_score": 0.553
+    },
+    {
+      "date": "2022-08-16",
+      "area_km2": 696.77,
+      "seasonal_z": 1.984,
+      "iso_score": 0.595,
+      "ae_score": 0.47999998927116394,
+      "anomaly_score": 0.553
+    },
+    {
+      "date": "2024-08-13",
+      "area_km2": 609.21,
+      "seasonal_z": 0.946,
+      "iso_score": 0.602,
+      "ae_score": 0.5329999923706055,
+      "anomaly_score": 0.547
+    },
+    {
+      "date": "2018-08-01",
+      "area_km2": 753.45,
+      "seasonal_z": 2.574,
+      "iso_score": 0.611,
+      "ae_score": 0.31299999356269836,
+      "anomaly_score": 0.54
+    },
+    {
+      "date": "2025-08-30",
+      "area_km2": 712.69,
+      "seasonal_z": 2.267,
+      "iso_score": 0.585,
+      "ae_score": 0.4350000023841858,
+      "anomaly_score": 0.534
+    },
+    {
+      "date": "2022-09-05",
+      "area_km2": 476.6,
+      "seasonal_z": 0.02,
+      "iso_score": 0.579,
+      "ae_score": 0.656000018119812,
+      "anomaly_score": 0.525
+    },
+    {
+      "date": "2016-08-17",
+      "area_km2": 675.7,
+      "seasonal_z": 1.778,
+      "iso_score": 0.575,
+      "ae_score": 0.4909999966621399,
+      "anomaly_score": 0.523
+    },
+    {
+      "date": "2022-08-11",
+      "area_km2": 713.72,
+      "seasonal_z": 2.108,
+      "iso_score": 0.591,
+      "ae_score": 0.38600000739097595,
+      "anomaly_score": 0.522
+    },
+    {
+      "date": "2025-07-28",
+      "area_km2": 696.35,
+      "seasonal_z": 2.032,
+      "iso_score": 0.591,
+      "ae_score": 0.3490000069141388,
+      "anomaly_score": 0.508
+    },
+    {
+      "date": "2022-09-02",
+      "area_km2": 549.14,
+      "seasonal_z": 0.648,
+      "iso_score": 0.53,
+      "ae_score": 0.7450000047683716,
+      "anomaly_score": 0.507
+    },
+    {
+      "date": "2025-08-29",
+      "area_km2": 736.28,
+      "seasonal_z": 2.528,
+      "iso_score": 0.582,
+      "ae_score": 0.32600000500679016,
+      "anomaly_score": 0.504
+    },
+    {
+      "date": "2025-08-27",
+      "area_km2": 739.59,
+      "seasonal_z": 2.61,
+      "iso_score": 0.614,
+      "ae_score": 0.18400000035762787,
+      "anomaly_score": 0.504
+    },
+    {
+      "date": "2021-08-21",
+      "area_km2": 542.55,
+      "seasonal_z": 0.297,
+      "iso_score": 0.603,
+      "ae_score": 0.45100000500679016,
+      "anomaly_score": 0.501
+    },
+    {
+      "date": "2021-08-23",
+      "area_km2": 566.37,
+      "seasonal_z": 0.612,
+      "iso_score": 0.595,
+      "ae_score": 0.453000009059906,
+      "anomaly_score": 0.5
+    },
+    {
+      "date": "2022-04-07",
+      "area_km2": 68.45,
+      "seasonal_z": 3.451,
+      "iso_score": 0.521,
+      "ae_score": 0.4399999976158142,
+      "anomaly_score": 0.488
+    },
+    {
+      "date": "2024-09-02",
+      "area_km2": 668.25,
+      "seasonal_z": 1.959,
+      "iso_score": 0.522,
+      "ae_score": 0.5759999752044678,
+      "anomaly_score": 0.485
+    },
+    {
+      "date": "2025-09-08",
+      "area_km2": 669.65,
+      "seasonal_z": 2.113,
+      "iso_score": 0.563,
+      "ae_score": 0.38600000739097595,
+      "anomaly_score": 0.484
+    },
+    {
+      "date": "2016-08-20",
+      "area_km2": 663.62,
+      "seasonal_z": 1.656,
+      "iso_score": 0.549,
+      "ae_score": 0.48100000619888306,
+      "anomaly_score": 0.481
+    },
+    {
+      "date": "2023-03-06",
+      "area_km2": 87.0,
+      "seasonal_z": 8.224,
+      "iso_score": 0.485,
+      "ae_score": 0.09099999815225601,
+      "anomaly_score": 0.48
+    },
+    {
+      "date": "2022-08-21",
+      "area_km2": 627.76,
+      "seasonal_z": 1.254,
+      "iso_score": 0.536,
+      "ae_score": 0.5699999928474426,
+      "anomaly_score": 0.479
+    },
+    {
+      "date": "2024-07-07",
+      "area_km2": 297.33,
+      "seasonal_z": -1.214,
+      "iso_score": 0.562,
+      "ae_score": 0.7059999704360962,
+      "anomaly_score": 0.478
+    },
+    {
+      "date": "2021-08-15",
+      "area_km2": 657.13,
+      "seasonal_z": 1.502,
+      "iso_score": 0.633,
+      "ae_score": 0.12800000607967377,
+      "anomaly_score": 0.476
+    },
+    {
+      "date": "2017-08-03",
+      "area_km2": 515.38,
+      "seasonal_z": -0.042,
+      "iso_score": 0.583,
+      "ae_score": 0.4790000021457672,
+      "anomaly_score": 0.472
+    },
+    {
+      "date": "2021-08-20",
+      "area_km2": 564.85,
+      "seasonal_z": 0.533,
+      "iso_score": 0.601,
+      "ae_score": 0.34299999475479126,
+      "anomaly_score": 0.47
+    },
+    {
+      "date": "2021-07-26",
+      "area_km2": 627.09,
+      "seasonal_z": 1.337,
+      "iso_score": 0.634,
+      "ae_score": 0.11999999731779099,
+      "anomaly_score": 0.47
+    }
+  ],
+  "yearly_counts": {
+    "2015": 8,
+    "2016": 8,
+    "2017": 8,
+    "2018": 8,
+    "2019": 8,
+    "2020": 8,
+    "2021": 8,
+    "2022": 8,
+    "2023": 8,
+    "2024": 8,
+    "2025": 8
+  }
+}

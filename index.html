@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>太湖蓝藻水华智能监测与预测系统</title>
+<link rel="stylesheet" href="vendor/leaflet.css" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🛰️</span>
+    <div>
+      <h1>太湖蓝藻水华智能监测与预测系统</h1>
+      <p class="sub">Sentinel-2 · 影响因子分析 · 机器学习/深度学习 · 可解释 AI</p>
+    </div>
+  </div>
+  <div class="badges">
+    <span id="modeBadge" class="badge badge-demo">数据加载中…</span>
+    <button id="btnAbout" class="ghost">方法与说明</button>
+  </div>
+</header>
+
+<div id="errBar" class="errbar" hidden></div>
+
+<main class="layout">
+  <section class="map-wrap">
+    <div id="map"></div>
+    <div class="legend">
+      <div class="legend-title">7 天爆发概率</div>
+      <div class="legend-scale"><span>低</span><i></i><span>高</span></div>
+      <div class="legend-note">点击湖区查看数据与预测</div>
+    </div>
+    <div id="hoverTip" class="hover-tip"></div>
+  </section>
+
+  <aside class="panel">
+    <div class="card zone-head">
+      <div>
+        <h2 id="zoneName">请点击地图上的湖区</h2>
+        <p id="zoneMeta" class="muted">太湖共 8 个监测湖区</p>
+      </div>
+      <div id="zoneArea" class="big-num">—</div>
+    </div>
+
+    <div class="card">
+      <h3>未来预测 <span class="hint">概率=是否发生，面积=量的多少</span></h3>
+      <div id="predGrid" class="pred-grid"></div>
+      <p class="muted small" id="predAsOf"></p>
+    </div>
+
+    <div class="card">
+      <h3>历史蓝藻面积（月均）</h3>
+      <div id="chartSeries" class="chart"></div>
+    </div>
+
+    <div class="card">
+      <h3>该湖区主导影响因子</h3>
+      <div id="chartFactors" class="chart-sm"></div>
+    </div>
+
+    <div class="card" id="realCard" hidden>
+      <h3>Sentinel-2 实测</h3>
+      <div id="realTable"></div>
+    </div>
+  </aside>
+</main>
+
+<section class="bottom">
+  <div class="card">
+    <h3>模型精度与尺度选择 <span class="hint">按精度决定能做日/周/月/季/年哪一档</span></h3>
+    <div id="metricsTable" class="table-wrap"></div>
+  </div>
+  <div class="card">
+    <h3>AI 技术栈</h3>
+    <div class="ai-grid">
+      <div><b>时序深度学习</b><p>GRU + 加性注意力，多任务输出 1/7/30/90/365 天后的全湖面积；注意力权重可解释"哪几天最关键"。</p></div>
+      <div><b>梯度提升树 / 随机森林</b><p>表格数据的强基线，配合置换重要性给出主导因子排序。</p></div>
+      <div><b>可解释性 XAI</b><p>置换重要性 + 偏依赖曲线（PDP）+ 滞后相关分析，回答"因子如何影响爆发"。</p></div>
+      <div><b>异常检测</b><p>季节 z-score + 孤立森林 + 自编码器，识别异常水华事件。</p></div>
+      <div><b>不确定性量化</b><p>共形预测（Conformal Prediction）给出面积预测的置信区间。</p></div>
+      <div><b>工程化</b><p>时间序列切分防泄漏、多尺度评估、静态站点部署（GitHub Pages）。</p></div>
+    </div>
+  </div>
+</section>
+
+<div id="about" class="modal" hidden>
+  <div class="modal-box">
+    <h2>方法与数据说明</h2>
+    <div id="aboutBody"></div>
+    <button id="btnCloseAbout" class="primary">知道了</button>
+  </div>
+</div>
+
+<!-- 依赖全部本地化：双击打开（file://）也能用，不需要联网、不需要起服务器 -->
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/echarts.min.js"></script>
+<script src="data/bundle.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
